@@ -113,3 +113,4 @@ ITT элита продолжает обсуждает будущее этого
 - C# Fundamentals: Development for Absolute Beginners - https://goo.gl/meyyxO
 - Коллекция видеоуроков, по всему дотнетовскому и смежным темам (250 часов, на русском) - https://nnm-club.me/forum/viewtopic.php?t=891636
 - Набор курсов по C# от O'Reilly Media (28 часов, на английском) - http://rutracker.org/forum/viewtopic.php?t=5082978
+- Годные курсы для ньюфагов - https://ulearn.me/
